@@ -186,7 +186,7 @@ The application allows the user to upload test data, select one of the trained c
 
 **GitHub Repository:** [ML_Assignment_2_Steel_Plate_Fault_Classification](https://github.com/hatinderkhosla/ML_Assignment_2_Steel_Plate_Fault_Classification)
 
-**Live Streamlit App:** Steel Plate Fault Classification – Streamlit App
+**Live Streamlit App:** [Steel Plate Fault Classification – Streamlit App](https://mlassignment2steelplatefaultclassification-b8vamppncmz7csra7gr.streamlit.app/)
 
 **BITS Virtual Lab Screenshot:** Included in the final PDF submission.
 
