@@ -149,8 +149,6 @@ Train and evaluate all models:
 python train_models.py
 ```
 
-This command downloads the UCI dataset, creates the train/validation/test partitions, trains all five models, evaluates them, and saves the model files and results.
-
 Generate the report:
 
 ```bash
@@ -179,8 +177,6 @@ The application includes:
 * Classification report
 * Confusion matrix
 * Stored held-out test results
-
-The application allows the user to upload test data, select one of the trained classification models, generate predictions and view the corresponding evaluation results.
 
 ### 11. Final Submission Links
 
