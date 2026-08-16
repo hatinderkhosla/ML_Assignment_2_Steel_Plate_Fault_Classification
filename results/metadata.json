@@ -1,0 +1,24 @@
+{
+  "dataset": "Steel Plates Faults",
+  "source": "UCI Machine Learning Repository",
+  "uci_id": 198,
+  "instances": 1941,
+  "features": 27,
+  "classes": [
+    "Pastry",
+    "Z_Scratch",
+    "K_Scratch",
+    "Stains",
+    "Dirtiness",
+    "Bumps",
+    "Other_Faults"
+  ],
+  "split": {
+    "train": 1358,
+    "validation": 291,
+    "test": 292
+  },
+  "random_state": 1837,
+  "winner_selected_from": "validation weighted F1",
+  "overall_winner": "Random_Forest"
+}
