@@ -184,11 +184,11 @@ The application allows the user to upload test data, select one of the trained c
 
 ### 11. Final Submission Links
 
-**GitHub Repository:** `<ADD AFTER CREATING GITHUB REPOSITORY>`
+**GitHub Repository:** [ML_Assignment_2_Steel_Plate_Fault_Classification](https://github.com/hatinderkhosla/ML_Assignment_2_Steel_Plate_Fault_Classification)
 
-**Live Streamlit App:** `<ADD AFTER DEPLOYMENT>`
+**Live Streamlit App:** Steel Plate Fault Classification – Streamlit App
 
-**BITS Virtual Lab Screenshot:** Add the required screenshot to the final PDF.
+**BITS Virtual Lab Screenshot:** Included in the final PDF submission.
 
 ### 12. Pre-Submission Checklist
 
