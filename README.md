@@ -193,13 +193,12 @@ The application allows the user to upload test data, select one of the trained c
 ### 12. Pre-Submission Checklist
 
 Run the complete pipeline in BITS Virtual Lab and verify:
-
-* [ ] All model files are generated.
-* [ ] `results/test_results.csv` contains the actual final metrics.
-* [ ] `final_report.md` contains the actual values.
-* [ ] GitHub repository contains the required files.
-* [ ] Streamlit application opens successfully.
-* [ ] Screenshot proves execution on BITS Virtual Lab.
-* [ ] Repository names, comments, UI wording and observations are customized and understood by the student.
-* [ ] The model observations accurately interpret the final test results and identify Random Forest as the overall winner.
-* [ ] GitHub Repository and Streamlit App links are updated before submitting the final PDF.
+All model files are generated.
+results/test_results.csv` contains the actual final metrics.
+final_report.md` contains the actual values.
+GitHub repository contains the required files.
+Streamlit application opens successfully.
+Screenshot proves execution on BITS Virtual Lab.
+Repository names, comments, UI wording and observations are customized and understood by the student.
+The model observations accurately interpret the final test results and identify Random Forest as the overall winner.
+GitHub Repository and Streamlit App links are updated before submitting the final PDF.
